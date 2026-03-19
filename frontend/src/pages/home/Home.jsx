@@ -9,6 +9,7 @@ function Home() {
         <h1>Simoltor Game</h1>
         <Link to={"/game"}>Start Game</Link>
         <Link to={"/howtoplay"}>How To Play</Link>
+        <Link to={"/score"}>Hige Score</Link>
         
 
     </div>
